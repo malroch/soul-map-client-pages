@@ -1,0 +1,840 @@
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Strategic Soul Map | GeminiMasters </title>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+  <meta name="description" content="Your personalized Strategic Soul Map — Western Astrology, Human Design, Vedic Astrology, BaZi, and Numerology synthesized in the Master's Voice." />
+
+  <link href="https://fonts.gstatic.com" rel="preconnect"/>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js"></script>
+  <link href="https://cdn.tailwindcss.com" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root { color-scheme: dark; }
+    .gm-bg-overlay { position: absolute; inset: 0; background-image: linear-gradient(to bottom, #3b407f, #492b5f, #1f2032); opacity: .35; pointer-events: none; }
+    .prose p { margin-bottom: 1em; }
+    .accent { color: #D4AF37; } /* accent color for section headers/cards */
+    header, section { position: relative; z-index: 0; }
+    .gm-bg-overlay { position: absolute; inset: 0; z-index: -1; opacity: .35; }
+
+   /* center the two columns under the section title */
+   .gm-center { max-width: 1060px; margin-left: auto; margin-right: auto; }
+   .gm-cols { display: grid; grid-template-columns: 1fr; gap: 2.5rem 3.5rem; }
+   @media (min-width: 768px){
+     .gm-cols { grid-template-columns: repeat(2, minmax(0,1fr)); }
+     /* pull the columns inward toward the center line */
+     .gm-cols > *:nth-child(odd){ justify-self: end; padding-right: 1.5rem; }
+     .gm-cols > *:nth-child(even){ justify-self: start; padding-left: 1.5rem; }
+   }
+  </style>
+  <style>
+    :root {
+      --gm-gold: #D6B370; /* your gold */
+    }  
+    .gm-gold { color: var(--gm-gold); }
+
+    /* badges/chips used in foundations + per-system headers */
+    .gm-chip{
+      font-size: .9rem;
+      border-radius: 1rem;
+      padding: .25rem .6rem;
+      background: rgba(17,17,17,.55);
+      border: 1px solid #3f3f46; /* neutral-700 */
+      line-height: 1.25rem;
+    }
+
+    /* optional: bump body contrast slightly on darker monitors */
+    .gm-body { color: #D1D5DB; } /* ~gray-300 */
+  </style>
+</head>
+<body class="antialiased bg-neutral-950 text-white font-[Inter]">
+
+<header class="relative py-12 px-4 bg-gradient-to-br from-neutral-800 to-neutral-900">
+  <div class="gm-bg-overlay"></div>
+
+  <!-- Centered Logo -->
+  <div class="relative max-w-6xl mx-auto text-center">
+    <img src="assets/logo.png" alt="GeminiMasters Logo"
+         class="mx-auto h-20 md:h-28 opacity-95 hover:opacity-100 transition-opacity duration-200"/>
+  </div>
+
+  <!-- Visible Page Title + Subtitle -->
+  <div class="relative max-w-5xl mx-auto text-center mt-8">
+    <h1 class="text-5xl md:text-7xl leading-tight pb-2 font-medium text-transparent bg-clip-text
+               bg-gradient-to-r from-yellow-200 via-yellow-400 to-yellow-600 mb-4">
+      Strategic Soul Map
+    </h1>
+    <p class="text-xl md:text-2xl leading-relaxed text-gray-200">
+      A unified reading in The Master's Voice – Western Astrology, Human Design, Vedic Astrology, BaZi, and Numerology aligned into one, coherent and personalised map.
+      Not a forecast. A rediscovery of the cosmic design that has always been yours.
+    </p>
+
+    
+  </div>
+</header>
+
+<!-- Mystic Divider -->
+<section class="py-10 px-4 bg-gradient-to-t from-neutral-950 to-neutral-800 text-center relative">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-xl mx-auto text-2xl text-gray-400 tracking-widest">☉ ☽ ♂ ♀ ♃ ♄ ♅ ♆ ♇ ⚝ ⟴</div>
+</section>
+
+<!-- Cosmic Foundations -->
+<section class="py-20 px-6 bg-gradient-to-b from-neutral-900 to-neutral-950 text-white relative gm-no-overlay">
+  <div class="gm-bg-overlay"></div>
+
+  <div class="relative mx-auto max-w-[750px]">
+    <h2 class="text-center text-5xl font-bold mb-10 accent">✦ Your Cosmic Foundations</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-y-10 gap-x-9 justify-items-center text-left text-lg text-gray-200">
+      <!-- Western Astrology -->
+      <div class="w-full max-w-[600px]">
+        <h3 class="font-semibold accent mb-2">Western Astrology</h3>
+        <p>♈︎ Sun: <span class="gm-gold">Virgo</span></p>
+        <p>☽ Moon: <span class="gm-gold">Scorpio</span></p>
+        <p>↑ Rising: <span class="gm-gold">Libra</span></p>
+        <p>⋄ Dominant Element: <span class="gm-gold">Earth</span></p>
+        <p>⌂ House Emphasis: <span class="gm-gold">12</span></p>
+        <p>⚖︎ Modality: <span class="gm-gold">Fixed</span></p>
+
+        
+      </div>
+
+      <!-- Human Design -->
+      <div class="w-full max-w-[600px]">
+        <h3 class="font-semibold accent mb-2">Human Design</h3>
+        <p>✧ Type: <span class="gm-gold">Projector</span></p>
+        <p>✦ Authority: <span class="gm-gold">Emotional</span></p>
+        <p>⚛ Profile: <span class="gm-gold">4/6</span></p>
+
+        
+	<p>☲ Gates &amp; Channels: <span class="gm-gold">16-48, 37-40</span></p>
+	<p>☯ Centers Defined: <span class="gm-gold">Heart, Solar Plexus, Spleen, Throat</span></p>
+      </div>
+
+      <!-- Numerology -->
+      <div class="w-full max-w-[600px]">
+        <h3 class="font-semibold accent mb-2">Numerology</h3>
+
+        <p>
+          ★ Life Path:
+          <span class="gm-gold">6</span>
+          
+        </p>
+
+        <p>
+          ✦ Expression (Destiny):
+          <span class="gm-gold">7</span>
+          
+        </p>
+
+        <p>
+          ❤ Soul Urge:
+          <span class="gm-gold">1</span>
+          
+          
+        </p>
+
+        <p>
+          ✧ Personality:
+          <span class="gm-gold">6</span>
+          
+          
+        </p>
+
+        <p>
+          ◆ Birthday:
+          <span class="gm-gold">2</span>
+          
+        </p>
+
+        <p>
+          ▦ Maturity:
+          <span class="gm-gold">4</span>
+          
+        </p>
+
+        
+
+        
+        
+      </div>
+
+      <!-- Vedic Astrology -->
+	<div class="w-full max-w-[600px]">
+  	<h3 class="font-semibold accent mb-2">Vedic Astrology</h3>
+
+  	<p>↑ Ascendant: <span class="gm-gold">Virgo</span></p>
+  	<p>☽ Moon (Rāśi): <span class="gm-gold">Libra</span></p>
+
+  	<p>
+    	★ Nakshatra: <span class="gm-gold">Swati</span>
+    	 <span class="gm-gold">(Pada 2)</span>
+  	</p>
+
+  	<p>☉ Sun (Rāśi): <span class="gm-gold">Leo</span></p>
+
+  	
+  	<p>
+    	⟡ Ayanamsa: <span class="gm-gold">Lahiri</span>
+    	 <span class="gm-gold">(24.024946743304273)</span>
+  	</p>
+  	
+
+  	<p>⚷ Dasha Period: <span class="gm-gold">Jupiter Mahadasha</span></p>
+	</div>
+
+      <!-- BaZi / Chinese Metaphysics -->
+      <div class="w-full md:col-span-2 max-w-[960px]">
+        <h3 class="font-semibold accent mb-2">BaZi / Chinese Metaphysics</h3>
+
+        <p>⛩ Day Master: <span class="gm-gold">Yang Metal</span></p>
+	
+ 	 
+  	<p>🜁 Elemental Balance:</p>
+  	<p class="leading-relaxed">
+    	
+      	<span class="gm-gold">Wood: 1</span>
+      	<span class="opacity-60"> • </span>
+    	
+      	<span class="gm-gold">Fire: 1</span>
+      	<span class="opacity-60"> • </span>
+    	
+      	<span class="gm-gold">Earth: 1</span>
+      	<span class="opacity-60"> • </span>
+    	
+      	<span class="gm-gold">Metal: 5</span>
+      	<span class="opacity-60"> • </span>
+    	
+      	<span class="gm-gold">Water: 0</span>
+      	
+    	
+  	</p>
+	
+        <p>🜂 Chinese Zodiac: <span class="gm-gold">Rabbit</span></p>
+
+        
+        
+
+        
+
+        
+          <p class="mt-3">⚛ Ten Gods: <span class="gm-gold">Friend, Rob Wealth</span></p>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mystic Divider -->
+<section class="py-10 px-4 bg-gradient-to-t from-neutral-950 to-neutral-800 text-center relative">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-xl mx-auto text-2xl text-gray-400 tracking-widest">☉ ☽ ♂ ♀ ♃ ♄ ♅ ♆ ♇ ⚝ ⟴</div>
+</section>
+
+<!-- ===== Western Astrology ===== -->
+<section class="relative py-20 px-4 bg-gradient-to-b from-neutral-800 to-neutral-950 text-center text-white">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 accent">♈︎ Western Astrology</h2>
+    <p class="text-sm md:text-base text-gray-300 italic leading-relaxed -mt-4 mb-6">
+   	Western astrology describes your lived personality and life themes — how your psyche expresses itself through archetype, relationship, and choice.
+	</p>
+
+        <!-- Foundation chips appear here -->
+    <div class="mt-3 flex flex-wrap justify-center gap-2">
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Sun:</span>
+      <span class="gm-gold ml-1">Virgo</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Moon:</span>
+      <span class="gm-gold ml-1">Scorpio</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Rising:</span>
+      <span class="gm-gold ml-1">Libra</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Element:</span>
+      <span class="gm-gold ml-1">Earth</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Houses:</span>
+      <span class="gm-gold ml-1">12</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Modality:</span>
+      <span class="gm-gold ml-1">Fixed</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Stellium:</span>
+      <span class="gm-gold ml-1">No major stellium</span>
+    </span>
+  
+</div>
+
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mt-6">You are a Virgo Sun with a Scorpio Moon and Libra rising. Your Sun and Venus are in the 12th house, while your Moon and Saturn are in the 1st house. Earth is emphasized in your chart, giving you a practical streak alongside deep emotional intensity and a strong awareness of other people.
+
+You tend to notice what needs attention and feel responsible for responding carefully. Libra rising helps you read a room and seek fairness, while Scorpio Moon experiences feelings privately and with force. Saturn in the 1st can make you self-conscious or cautious about how you come across; the 12th-house Sun and Venus suggest that much of your warmth and creativity develops away from an audience. You may need solitude to understand what you feel before you can explain it clearly.</div>
+    
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Purpose</h3>
+        <p class="text-gray-200">Your Virgo Sun points toward service through discernment, care, and the ability to improve what is within reach. The 12th-house placement makes this work especially meaningful when it includes reflection, compassion, or support offered without the need for recognition. Your Midheaven in Cancer adds a public direction shaped by care, protection, and emotional understanding.
+
+The North Node in Sagittarius in the 3rd house brings purpose into everyday speech and learning. You are here to make your observations useful and truthful, and to build confidence by sharing what you know while staying open to what you have yet to learn.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Current Life Challenge</h3>
+        <p class="text-gray-200">Your chart holds a tension between keeping your emotions contained and wanting to be understood. Scorpio Moon and Saturn in the 1st can make vulnerability feel risky, while Libra rising encourages you to stay composed and considerate. You may take on the work of managing the mood around you, then find it difficult to say what you need.
+
+With the Sun and Venus in the 12th house, you may also question whether your efforts or affection are being seen. At this stage of life, the challenge is to make room for privacy without disappearing into it, and to practice asking for support before pressure builds.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Evolutionary Edge</h3>
+        <p class="text-gray-200">Your North Node is in Sagittarius in the 3rd house, with the South Node in Gemini in the 9th. Growth comes through speaking plainly, asking direct questions, and learning from the people and experiences close at hand. You are moving from relying on broad explanations or familiar opinions toward forming a lived, honest point of view.
+
+Saturn in Libra asks you to develop self-respect through fair boundaries. Pluto in Capricorn in the 3rd adds seriousness to your words and learning: you are being stretched to use your voice with care, without making every conversation a test of control or certainty.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Soul Gifts</h3>
+        <p class="text-gray-200">Your Virgo Sun can bring patience, precision, and a strong eye for what would make a situation work better. Scorpio Moon offers emotional perception and loyalty, while Libra rising supports tact and an instinct for fairness. Together, these qualities can help you understand both the details and the feelings beneath them.
+
+Mercury in Leo in the 11th house supports expressive ideas and a generous presence in groups. Mars in Cancer in the 10th can motivate you to protect what matters and work toward goals with personal commitment. When you trust your judgment without demanding perfection, others can experience you as thoughtful, perceptive, and steady.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Karmic Patterns</h3>
+        <p class="text-gray-200">The Gemini–Sagittarius nodal axis can repeat a pattern of gathering many ideas while hesitating to trust your own understanding. You may look for the perfect explanation, or defer to a confident authority, when a sincere question or simple statement would serve you better.
+
+The 12th-house Sun and Venus can draw you toward private giving, hidden affection, or work that goes unnoticed. Jupiter in Taurus in the 8th points to lessons around trust, shared resources, and emotional dependence: steadiness matters, but closeness also requires honest communication. Saturn in the 1st may reinforce a habit of judging yourself before others have had the chance to respond.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Insights</h3>
+        
+          <p class="text-gray-200">Your sensitivity is not proof that you are too much; it is information that needs time, privacy, and a safe way to be expressed. You do not have to explain every feeling immediately, but you can let someone trustworthy know that something matters to you.
+
+You are allowed to be learning in public. A clear question, a changed opinion, or a boundary stated kindly can be more honest than appearing certain or agreeable. Your worth does not depend on being useful, composed, or easy to read.</p>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ===== Human Design ===== -->
+<section class="relative py-16 px-4 bg-gradient-to-br from-neutral-800 to-neutral-900 text-center text-white">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 accent">✧ Human Design</h2>
+    <p class="text-sm md:text-base text-gray-300 italic leading-relaxed -mt-4 mb-6">
+  	 Human Design maps your energetic mechanics — how your system is built to make decisions, use energy, and move through life with less resistance.
+	</p>
+
+	<div class="mt-3 flex flex-wrap justify-center gap-2">
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Type:</span>
+      <span class="gm-gold ml-1">Projector</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Authority:</span>
+      <span class="gm-gold ml-1">Emotional</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Profile:</span>
+      <span class="gm-gold ml-1">4/6</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Centers:</span>
+      <span class="gm-gold ml-1">Heart, Solar Plexus, Spleen, Throat</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Gates/Channels:</span>
+      <span class="gm-gold ml-1">16-48, 37-40</span>
+    </span>
+  
+</div>
+
+
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mt-6">You are an Emotional Projector with a 4/6 profile, a Split Definition, and the Right Angle Cross of Planning 3. Your defined Throat, Spleen, Heart/Ego, and Solar Plexus connect through the 16–48 and 37–40 channels, giving you expressive skill and depth alongside a strong instinct for agreements, loyalty, and emotional clarity.
+
+You are designed to recognize where people and groups can work better, then guide them with insight that has been developed through practice. The 16–48 channel links skill and expression: you can build expertise and communicate it compellingly when there is genuine recognition for what you offer. The 37–40 channel brings a strong sense of mutual care and fair exchange, along with a real need for rest and time apart after giving. Your 4/6 profile makes relationships and community important pathways for opportunity, while the later-life perspective of the 6th line grows through lived experience. As a Projector, you are not built to sustain a constant output; your influence is clearest when it is recognized and invited. Emotional Authority asks you to let clarity develop over time rather than deciding at the height of a feeling.</div>
+    
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Purpose</h3>
+        <p class="text-gray-200">You are here to help people and communities create workable agreements, strengthen cooperation, and make good use of their shared resources. The Right Angle Cross of Planning 3 points toward contribution through collective arrangements and practical support, not through carrying everyone’s needs alone.
+
+Your role is to recognize what a group can organize more wisely and offer guidance when it is invited. You embody a form of leadership that joins emotional awareness with practiced skill, while keeping care and responsibility reciprocal.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Current Life Challenge</h3>
+        <p class="text-gray-200">The central tension is between seeing what could improve and feeling pressure to act before anyone has recognized your guidance. When you push your insight into situations that are not ready to receive it, you may meet resistance or feel overlooked. Waiting for an invitation does not mean withholding your gifts; it means discerning where your contribution is genuinely wanted, especially around significant work, relationships, and commitments.
+
+Your defined Solar Plexus brings emotional movement, so a strong feeling in the moment is not necessarily a final answer. Your undefined Head and Ajna can amplify questions and pressure to reach certainty; your undefined Sacral and Root can make other people’s urgency or work pace feel like your own. Your undefined G center may heighten questions of direction and belonging, while your undefined Heart/Ego is not a concern here: it is defined, giving you consistent access to willpower, though not an obligation to prove your worth through constant promises.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Evolutionary Edge</h3>
+        <p class="text-gray-200">Your growth comes from trusting recognition and timing more than urgency. Notice who actively seeks your perspective and whether the opportunity gives you room to consider it. Then allow your emotional wave to move before you commit; clarity may arrive as steadiness over time, not as an instant answer.
+
+The next level is not doing more to earn a place. It is choosing commitments that honor your need for focused contribution, fair exchange, and recovery. When you wait for the right invitation and respond from emotional clarity, your skill can be received as guidance rather than experienced by others as pressure.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Soul Gifts</h3>
+        <p class="text-gray-200">Your defined Throat gives you a consistent capacity for expression, and the 16–48 channel supports communication shaped by depth, practice, and enthusiasm for developing skill. Others may experience you as capable of naming what needs attention and showing how to improve it, especially when they are ready to hear your perspective. Your defined Spleen adds a steady instinctive awareness of what feels healthy or timely in the moment; it can inform you, but it does not replace the slower clarity of Emotional Authority.
+
+The 37–40 channel brings a gift for creating bonds through loyalty, care, and clear agreements. Your defined Heart/Ego can support focused will and follow-through when you choose a commitment that is truly yours, while your defined Solar Plexus gives emotional depth and sensitivity to what is happening between people. Together, these qualities can make you a perceptive guide who values both competence and genuine reciprocity.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Karmic Patterns</h3>
+        <p class="text-gray-200">The 4/6 profile can create a recurring pull between wanting dependable community and needing distance to see people and situations clearly. You may feel responsible for maintaining bonds or preserving harmony, especially when others rely on your perspective. The 37–40 channel supports loyalty and mutual care, but its lesson includes making agreements explicit and honoring the need for solitude after periods of giving.
+
+The 16–48 channel can turn the desire to be capable into pressure to keep refining yourself until you feel beyond criticism. At work, that may show up as over-preparing or offering expertise before it is invited; in relationships, it may appear as trying to solve what someone has not asked you to solve. Undefined centers can add pressure to find certainty, keep pace, or prove belonging, but those pressures do not have to determine your choices. Your defined Heart/Ego can make your willpower dependable; the pattern to watch is treating that capacity as a promise to carry more than is fair.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Insights</h3>
+        
+          <p class="text-gray-200">You do not need to make your insight louder to make it valuable. Recognition is a meaningful signal for your Projector nature, and waiting for it can protect both your energy and the quality of your guidance.
+
+An emotional decision can take time without being a failure of judgment. Give important choices room to move through more than one mood, and notice what remains true when the intensity changes.
+
+Your care is strongest when exchange is mutual. Skill grows through practice, but you do not have to perfect yourself before you are allowed to contribute; choose the settings where your knowledge is welcomed and your effort is respected.</p>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ===== Vedic Astrology ===== -->
+<section class="relative py-20 px-6 bg-gradient-to-br from-neutral-800 to-neutral-900 text-center text-white">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 accent">ॐ Vedic Astrology</h2>
+    <p class="text-sm md:text-base text-gray-300 italic leading-relaxed -mt-4 mb-6">
+  	Vedic astrology reveals your karmic blueprint and life timing — showing what ripens beneath the Western chart through dharma, karma, and dasha cycles.
+	</p>
+
+	<div class="mt-3 flex flex-wrap justify-center gap-2">
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Asc:</span>
+      <span class="gm-gold ml-1">Virgo</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Moon:</span>
+      <span class="gm-gold ml-1">Libra · Swati (Pada 2)</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Sun:</span>
+      <span class="gm-gold ml-1">Leo</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Ayanamsa:</span>
+      <span class="gm-gold ml-1">Lahiri</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Dasha:</span>
+      <span class="gm-gold ml-1">Jupiter Mahadasha</span>
+    </span>
+  
+</div>
+
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mt-6">In the sidereal (Vedic) lens, the same soul expresses through a Virgo Ascendant, Libra Moon in Swati (Pada 2), and a Leo Sun — revealing how karmic patterns and timing operate beneath the Western chart. With Lahiri ayanamsa and Whole Sign houses, this chart places Saturn in Virgo in the first house, the Moon in Libra in the second, and the Sun with Venus in Leo in the twelfth.
+
+You meet life by observing, improving, and taking responsibility for details others may miss. Saturn in your first house can make you serious about getting things right, sometimes before you have had the chance to feel at ease in yourself. Your Libra Moon seeks balance through speech, relationships, and a sense of fairness; Swati adds a strong need for independence and room to make your own choices. You may be sensitive to tension in your surroundings while also resisting pressure to conform.
+
+Your Leo Sun in the twelfth house points to a private center of pride, creativity, and warmth. You may need solitude to understand what you truly value, and you may prefer to contribute without always being seen. Sun and Venus together here bring imagination and a rich inner life, while asking you to distinguish generous privacy from hiding your needs.</div>
+    
+
+    
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Purpose</h3>
+        <p class="text-gray-200">Virgo rising gives purpose through useful attention: noticing what needs care, improving what can be improved, and offering skill in a form others can rely on. Your Libra Moon adds a gift for proportion, negotiation, and thoughtful speech. Your Leo Sun brings creativity and generosity, often expressed most sincerely away from the need for applause.
+
+Jupiter in the eighth supports work that requires research, discretion, or the ability to guide people through complicated transitions. Mars in Gemini in the tenth adds initiative and mental agility in public or professional life. Your purpose is not to solve everything for everyone; it is to use intelligence, empathy, and influence responsibly, while keeping clear boundaries around your energy and resources.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Current Life Challenge</h3>
+        <p class="text-gray-200">You are in Jupiter Mahadasha from March 2024 to March 2040. Jupiter sits in Aries in your eighth house, making this a period of growth through change, deeper study, trust, and the careful handling of shared resources or sensitive matters. Progress may come less through a straight path than through learning to face what is uncertain without rushing to control it.
+
+The eighth-house emphasis is joined by the chart’s twelfth-house Sun and Venus and second-house Moon. This makes privacy, emotional security, family values, and the use of your voice important themes. You may be learning when to keep something close, when to ask for support, and how to speak honestly without giving away more than you intend. Saturn’s presence in the first house adds pressure to mature, but it does not require you to carry every burden alone.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Evolutionary Edge</h3>
+        <p class="text-gray-200">Your growth asks you to bring Virgo discernment into service without turning it against yourself. Careful effort is a strength; constant self-correction can become a way of postponing action or approval. Saturn in the first house favors patience and earned confidence, especially when you build habits that are sustainable rather than punishing.
+
+Jupiter’s eighth-house period stretches your capacity to meet change with curiosity and sound judgment. The next major shift, Saturn Mahadasha beginning in March 2040, will emphasize discipline and responsibility more directly. The work now is to develop inner steadiness and practical wisdom so that future commitments rest on clear choices, not fear or obligation.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Soul Gifts</h3>
+        <p class="text-gray-200">Swati is associated with independence, adaptability, and the capacity to find direction through changing conditions. In Pada 2, its Libra placement emphasizes balance and discernment in how you relate, speak, and make choices. You can listen to differing views without losing the need to decide for yourself.
+
+Mercury, ruler of your Virgo Ascendant, is in Cancer in the eleventh house, supporting thoughtful communication within groups and networks. Mars in the tenth can help you act on ideas and pursue visible goals, while Jupiter in the eighth favors depth of understanding. These gifts become strongest when preparation is paired with self-trust, and when your wish to help does not erase your own limits.</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ===== BaZi ===== -->
+<section class="relative py-16 px-4 bg-gradient-to-br from-neutral-800 to-neutral-900 text-center text-white">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 accent">阴 BaZi / Chinese Metaphysics</h2>
+    <p class="text-sm md:text-base text-gray-300 italic leading-relaxed -mt-4 mb-6">
+  	 BaZi reveals your elemental constitution and life cycles — showing how resources, pressure, and timing interact so you can work with the seasons of your fate.
+	</p>
+	
+
+	
+	
+  	
+    	
+    	
+      	
+      	
+      	
+    	
+  	
+    	
+    	
+      	
+      	
+      	
+    	
+  	
+    	
+    	
+      	
+      	
+      	
+    	
+  	
+    	
+    	
+      	
+      	
+      	
+    	
+  	
+    	
+    	
+      	
+      	
+      	
+    	
+  	
+	
+
+	
+  	<div class="mt-3 flex flex-wrap justify-center gap-2">
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Day Master:</span>
+      <span class="gm-gold ml-1">Yang Metal</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Zodiac:</span>
+      <span class="gm-gold ml-1">Rabbit</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Ten Gods:</span>
+      <span class="gm-gold ml-1">Friend, Rob Wealth</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Elemental Balance:</span>
+      <span class="gm-gold ml-1">Wood:1, Fire:1, Earth:1, Metal:5, Water:0</span>
+    </span>
+  
+</div>
+	
+
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mt-6">You are a Geng Yang Metal Day Master, with Xin Mao in the year, Bing Shen in the month, Geng Shen in the day, and Geng Chen in the hour. Metal is strongly present, with five counts, while Water is less emphasized and absent from the element totals; Wood, Fire, and Earth each appear once.
+
+This pattern can feel like a strong instinct to be capable, direct, and self-reliant. The repeated Geng Metal in your day and hour, reinforced by Shen in both the month and day branches, favors clear standards and persistence. Bing Fire brings pressure to act with discipline, while the Mao Wood of the year points toward sensitivity to growth, fairness, and the needs around you. You may notice what is inconsistent quickly, but may take longer to put uncertainty into words.</div>
+    
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Purpose</h3>
+        <p class="text-gray-200">You are suited to bring clarity, consistency, and courage to situations that need sound judgment. Geng Metal’s directness, doubled in the day and hour, can help you identify what is useful, what needs repair, and where a decision is overdue. The month’s Bing Fire adds the capacity to respond to demands with discipline rather than avoidance.
+
+Your contribution becomes more complete when you pair precision with listening. The chart’s strong peer themes can support collaboration and shared leadership, while the less emphasized Water asks you to communicate your thinking and remain receptive to new information. You can be someone others rely on without carrying every responsibility alone.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Current Life Challenge</h3>
+        <p class="text-gray-200">Metal’s strong presence can make firmness a strength and a strain. You may hold yourself to exacting standards, resist changing your mind once you have chosen a course, or treat asking for help as a sign that you should have prepared better. With Water less emphasized, it may take deliberate effort to pause, express emotion, and let an idea develop before judging it.
+
+The Ten Gods add a clear tension: Rob Wealth in the year and Friend in the day and hour emphasize peers, comparison, independence, and shared influence. Bing as Seven Killings in the month adds pressure to meet demands and prove your readiness. You may feel pushed to keep up with others while also wanting to do things your own way. This chart alone does not show a current luck cycle, so it cannot establish which life pressures are most active now.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Evolutionary Edge</h3>
+        <p class="text-gray-200">Your growth comes from making strength more flexible, not from becoming less strong. Practice naming what you feel before deciding what to do about it. Give yourself time to revise an opinion, ask a clarifying question, or learn through a first draft rather than waiting until you can guarantee a perfect result.
+
+Water is less emphasized, so build its practical qualities into your routines: reflection, listening, rest, and steady communication. Let Wood’s single presence remind you to make room for gradual growth, and use Fire’s presence as constructive discipline rather than constant self-pressure. Your standards serve you best when they guide improvement without turning every mistake into a verdict on your worth.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Soul Gifts</h3>
+        <p class="text-gray-200">Your strengths include persistence, clear standards, and the ability to stay focused when a task becomes demanding. Repeated Geng Metal and Shen support practical judgment and a strong sense of personal agency. You may be especially effective when a situation requires careful assessment, steady effort, or the courage to address what others avoid.
+
+The Friend and Rob Wealth themes can also bring initiative and an instinct for learning alongside peers. Bing Seven Killings offers a capacity to meet challenge directly when you have a clear purpose. Your gifts are strongest when determination is balanced with curiosity, honest communication, and enough room to adapt.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Karmic Patterns</h3>
+        <p class="text-gray-200">Friend and Rob Wealth themes can repeat through friendships, sibling or peer dynamics, and group work. You may be drawn to capable people, yet find yourself measuring your progress against theirs or guarding your independence when cooperation would help. A useful pattern to watch is whether you share responsibility openly or silently take control because you trust your own method more.
+
+The month’s Seven Killings can make authority, deadlines, and high expectations feel personal. You might respond by becoming exceptionally prepared, then feel frustrated when others do not meet the same standard. When stress rises, the strong Metal pattern may favor holding tension in and staying productive; Water’s absence in the totals suggests that recovery and emotional release need conscious attention. This is a reflective BaZi reading, not a medical assessment.</p>
+      </div>
+      
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Insights</h3>
+        
+          <p class="text-gray-200">Your chart describes a strong capacity for resolve, not a requirement to be unshakable. Metal is strongly present, but that does not mean every situation needs a firm answer immediately. Pausing, listening, and changing course can be signs of discernment rather than weakness.
+
+The pressure represented by Bing Seven Killings can sharpen courage when it is met with preparation and support. You do not have to earn belonging by outperforming your peers or proving you can manage everything alone. Your self-trust grows when your standards include how honestly and sustainably you work, not only what you accomplish.</p>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ===== Numerology ===== -->
+<section class="relative py-16 px-4 bg-gradient-to-br from-neutral-800 to-neutral-900 text-center text-white">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6 accent">★ Numerology</h2>
+    <p class="text-sm md:text-base text-gray-300 italic leading-relaxed -mt-4 mb-6">
+  	 Numerology translates your soul’s frequency into a life path — clarifying your core drives, lessons, and the kind of impact you’re here to mature into.
+	</p>
+
+    <div class="mt-3 flex flex-wrap justify-center gap-2">
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Life Path:</span>
+      <span class="gm-gold ml-1">6</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Expression:</span>
+      <span class="gm-gold ml-1">7</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Soul Urge:</span>
+      <span class="gm-gold ml-1">1</span>
+    </span>
+  
+    <span class="gm-chip">
+      <span class="opacity-70">Personality:</span>
+      <span class="gm-gold ml-1">6</span>
+    </span>
+  
+</div>
+
+        
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mt-6">
+        You carry a Life Path 6 and Personality 6, a Soul Urge 1, an Expression 7, a Birthday 2, and a Maturity 4. Your path moves from the Leader’s inner drive through the Seeker’s thoughtful expression, into the Caretaker’s responsibility, and toward the Builder’s steady maturity.
+
+You may be the person who notices what others need and wants to make things better, while also needing room to think and decide for yourself. The 7 in your Expression brings curiosity, privacy, and a preference for understanding something deeply before sharing your view. Your strength is thoughtful care; a blind spot can be taking on too much or expecting yourself to have everything figured out before you ask for help.
+      </div>
+    
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Purpose</h3>
+        <p class="text-gray-200">The Life Path 6 points toward creating greater care, fairness, and responsibility in the places you touch. The Expression 7 adds a thoughtful, questioning approach: you are here to seek understanding, not simply follow what everyone else assumes.
+
+Your vector, 1 → 7 → 6 → 4, describes a useful progression: act from your own initiative, investigate deeply, apply what you learn in service, and build something dependable over time. Your purpose is not to solve everything for everyone; it is to make your care informed, sustainable, and real.</p>
+      </div>
+      
+
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Current Life Challenge</h3>
+        <p class="text-gray-200">No current cycle number is available, so the clearest challenge comes from the tension among your core numbers. The 6 wants to help and keep things steady, while the Soul Urge 1 wants independence and the right to choose your own direction. You may feel pulled between being dependable for others and protecting your own time, opinions, and ambitions.
+
+The Birthday 2 can make you sensitive to other people’s reactions. That sensitivity is useful, but it can lead you to soften your needs until they are hard to see. Practice saying what you want plainly, before frustration builds.</p>
+      </div>
+      
+
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Evolutionary Edge</h3>
+        <p class="text-gray-200">Your growth comes from joining independence with care rather than treating them as opposites. You do not have to earn belonging by being useful, and you do not have to reject support to prove that you can lead.
+
+The 7 asks you to trust your own inquiry, while the 4 of Maturity points toward patience, practical routines, and work built step by step. Let your questions guide you, then give your best ideas enough structure to become real.</p>
+      </div>
+      
+
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Soul Gifts</h3>
+        <p class="text-gray-200">The double 6 gives you a natural sense for what helps people feel supported and included. You may be good at noticing small needs, bringing calm to shared spaces, and following through when something matters.
+
+The Birthday 2 lends tact and cooperation, while the 7 brings careful observation and a desire to get beneath the surface. Combined with the 1’s initiative and the 4’s emerging steadiness, these gifts can help you turn a thoughtful idea into practical support.</p>
+      </div>
+      
+
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Karmic Patterns</h3>
+        <p class="text-gray-200">No karmic debt number is identified in the chart, so there is no basis here for naming a specific debt pattern. The recurring 6 does highlight a familiar tendency: noticing what needs attention and feeling responsible for fixing it, even when the task belongs to someone else.
+
+Your 1 and 2 add another pattern to watch. You may want to act independently but hesitate when you sense disagreement. You can respect another person’s feelings without handing over your decision.</p>
+      </div>
+      
+
+      
+      <div class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/60">
+        <h3 class="text-xl font-semibold mb-2 accent">Sacred Insights</h3>
+        
+          <p class="text-gray-200">Your care is a strength, not an obligation to carry everyone. The 6 is at its best when it offers support freely and leaves room for other people to take responsibility too.
+
+Your need for independence does not make you uncaring, and your need for quiet thought does not mean you are distant. The Soul Urge 1 and Expression 7 describe a real need to choose for yourself and understand things in your own way.</p>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Mystic Divider -->
+<section class="py-10 px-4 bg-gradient-to-t from-neutral-950 to-neutral-800 text-center relative">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-xl mx-auto text-2xl text-gray-400 tracking-widest">☉ ☽ ♂ ♀ ♃ ♄ ♅ ♆ ♇ ⚝ ⟴</div>
+</section>
+
+
+<!-- Integration & Reflection -->
+<section class="py-20 px-6 bg-neutral-900 text-white relative">
+  <div class="gm-bg-overlay"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <h2 class="text-5xl font-bold mb-6 accent">☉ Integration &amp; Reflection</h2>
+
+    
+    
+      <div class="prose prose-invert max-w-none text-gray-200 leading-relaxed mb-10 text-left">
+        You are a careful observer with a strong instinct for what needs attention and how to make it work better. Virgo Sun, Scorpio Moon, and Libra rising combine practical discernment, private emotional depth, and a wish for fairness; your 12th-house Sun and Venus suggest that much of your warmth and creativity grows away from public attention. As an Emotional Projector with a 4/6 profile, you offer your best guidance when your insight is recognized and you have time to reach clarity. The repeated 6 in your numerology reinforces care and responsibility, while Yang Metal adds resolve and high standards. A recurring tension is giving more than is yours to give, then keeping your own needs or uncertainty private.
+
+Your growth is to make care reciprocal and let strength include flexibility. You are here to turn what you notice into clear, useful guidance, while speaking from your own understanding rather than waiting for perfect certainty or relying on others to define what is true. In this Jupiter Mahadasha, from March 2024 to March 2040, the Vedic reading emphasizes learning through change, trust, deeper study, and thoughtful choices around shared resources. Give important decisions time to settle through more than one emotional state; ask direct questions, name what you need, and make agreements clear before committing. Choose work and relationships where your contribution is welcomed, your effort is respected, and rest is part of the exchange.
+      </div>
+    
+
+    
+    
+  </div>
+</section>
+
+<!-- Footer -->
+<section class="py-12 px-6 bg-gradient-to-t from-neutral-950 to-neutral-900 text-center">
+  <div class="gm-bg-overlay"></div>
+  <div class="text-gray-400 text-xl italic tracking-wider">
+    “The universe is not outside of you. Look inside yourself; everything that you want, you already are.”
+    <br/><span class="block text-sm mt-4">— Rumi</span>
+  </div>
+  <div class="text-sm text-gray-600 mt-6">This Strategic Soul Map represents your baseline cosmic architecture. Daily and seasonal readings build upon this foundation. — The Masters</div>
+</section>
+
+</body>
+</html>
